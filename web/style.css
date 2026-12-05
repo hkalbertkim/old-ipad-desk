@@ -1,0 +1,67 @@
+/* Safari 9.3.5: basic flex, margins, system fonts; no framework. */
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;width:100%;height:100%;background:#0c1119;color:#eef3fa;overflow:hidden}
+body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:14px;line-height:1.4;-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
+button,textarea{font:inherit}button{cursor:pointer;-webkit-appearance:none;appearance:none}
+button:focus,textarea:focus{outline:2px solid #9ce5cd;outline-offset:2px}
+#app{height:100%;width:100%;max-width:1440px;margin:0 auto;padding:20px 22px;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column}
+.hero{height:108px;-webkit-flex:0 0 108px;flex:0 0 108px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;margin-bottom:14px}
+.clock-block{width:31%;-webkit-flex:0 0 31%;flex:0 0 31%}
+.eyebrow{font-size:11px;letter-spacing:1.1px;color:#a8b6c8;font-weight:600;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center}
+.brand-divider{margin:0 9px;color:#4e5c70}.brand-mark{width:13px;height:13px;margin-right:9px;position:relative;display:inline-block}.brand-mark i{position:absolute;width:5px;height:5px;border-radius:1px;background:#9ce5cd}.brand-mark i:nth-child(2){left:7px;opacity:.7}.brand-mark i:nth-child(3){top:7px;opacity:.7}.brand-mark i:nth-child(4){left:7px;top:7px;opacity:.4}
+.clock-line{height:72px;line-height:72px;white-space:nowrap;font-variant-numeric:tabular-nums}
+#clock{font-size:72px;font-weight:500;letter-spacing:-3px}#seconds{font-size:22px;color:#66788f;margin-left:9px;letter-spacing:-.5px}
+.date{font-size:14px;color:#a8b6c8;letter-spacing:.1px}
+.weather-block{width:39%;-webkit-flex:0 0 39%;flex:0 0 39%;padding:0 18px 0 6px}
+.weather-current{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center}
+.weather-icon{font-size:42px;color:#e7d5aa;line-height:1;margin-right:11px}.ic{width:1em;height:1em;fill:currentColor;display:inline-block;vertical-align:-.1em}
+.weather-temp{font-size:48px;line-height:1;font-weight:500;letter-spacing:-1.6px;margin-right:15px;white-space:nowrap}.weather-temp small{font-size:26px;vertical-align:13px;margin-left:1px;color:#b7c4d5}
+.weather-copy strong{font-size:17px;display:block;font-weight:600}.weather-copy span{font-size:12px;color:#9caec3;display:block;margin-top:5px;white-space:nowrap}
+.weather-next{font-size:12px;color:#7f92aa;margin-top:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.host-block{width:30%;-webkit-flex:0 0 30%;flex:0 0 30%;text-align:right}
+.connection{display:inline-block;border:1px solid #28483f;border-radius:20px;padding:4px 10px;color:#9ce5cd;background:#142a25;font-size:11px;font-weight:600;white-space:nowrap}
+.connection i{display:inline-block;width:5px;height:5px;border-radius:50%;background:currentColor;margin-right:6px;vertical-align:1px}
+.connection.waiting{color:#adbdcf;border-color:#2b394b;background:#182131}.connection.offline{color:#efba8a;border-color:#54412e;background:#2a221c}
+.host-title{font-size:17px;font-weight:500;display:block;margin-top:10px}.hardware{display:block;font-size:12px;color:#98a9bd;margin-top:3px}.collection-time{display:block;font-size:11px;color:#697e98;margin-top:5px}
+.metrics{display:-webkit-flex;display:flex;-webkit-flex:0 0 116px;flex:0 0 116px;height:116px;margin-bottom:12px}
+.metric-card{background:#151e2b;border:1px solid #253043;border-radius:12px;padding:12px 13px 10px;-webkit-flex:1 1 0;flex:1 1 0;min-width:0}
+.metric-card+.metric-card{margin-left:10px}.metric-label{color:#b2c0d1;font-size:12px;font-weight:500;white-space:nowrap}
+.metric-dot,.legend i{display:inline-block;width:5px;height:5px;border-radius:50%;margin-right:6px;vertical-align:2px}.mint{background:#9ce5cd}.blue{background:#81b9ed}.lilac{background:#b0a2e6}.amber{background:#e8bd7c}
+.metric-number{height:43px;line-height:43px;white-space:nowrap;font-size:34px;font-weight:500;letter-spacing:-1.2px;font-variant-numeric:tabular-nums}.metric-number small{font-size:15px;font-weight:400;letter-spacing:0;color:#93a5bc;margin-left:5px}
+.meter{height:3px;border-radius:2px;background:#253144;overflow:hidden;margin:4px 0 8px}.meter>span{display:block;height:3px;width:0;border-radius:2px;max-width:100%}
+.mint-fill{background:#9ce5cd}.blue-fill{background:#81b9ed}.lilac-fill{background:#b0a2e6}
+.metric-detail{font-size:10px;color:#8296ae;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.detail-separator{margin:0 5px;color:#50657f}
+.network-line{height:29px;line-height:29px;white-space:nowrap;font-variant-numeric:tabular-nums;margin-top:4px}.network-line strong{font-size:25px;font-weight:500;letter-spacing:-.6px}.network-line small{font-size:11px;color:#879bb3;margin-left:5px}.direction{font-size:15px;margin-right:6px;color:#e8bd7c}.network-line.upload{height:21px;line-height:21px;margin-top:0;margin-bottom:6px}.upload strong{font-size:17px;color:#bbc8d9}.upload .direction{color:#b0a2e6}.is-stale .metric-number,.is-stale .network-line{color:#65788f}.is-stale .meter>span{width:0!important}
+.trends{display:-webkit-flex;display:flex;-webkit-flex:1 1 auto;flex:1 1 auto;min-height:150px;margin-bottom:12px}
+.panel{background:#111a26;border:1px solid #253043;border-radius:12px;min-width:0}
+.trend-panel{-webkit-flex:1 1 0;flex:1 1 0;position:relative;overflow:hidden}.trend-panel+.trend-panel{margin-left:12px}
+.panel-heading{height:43px;padding:13px 15px 0;display:-webkit-flex;display:flex;-webkit-align-items:baseline;align-items:baseline;-webkit-justify-content:space-between;justify-content:space-between}
+h2{font-size:13px;font-weight:600;margin:0;letter-spacing:.2px}.legend{font-size:10px;color:#91a4bd;white-space:nowrap}.legend span+span{margin-left:10px}.legend i{width:4px;height:4px;margin-right:5px;vertical-align:1px}
+.chart-wrap{position:absolute;top:47px;bottom:29px;left:15px;right:15px}canvas{display:block;width:100%;height:100%}
+.chart-empty{position:absolute;left:0;right:0;top:35%;text-align:center;font-size:12px;color:#5f758f;pointer-events:none}
+.chart-caption{position:absolute;left:15px;right:15px;bottom:10px;display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between;color:#657b95;font-size:10px}
+.tools{display:-webkit-flex;display:flex;-webkit-flex:0 0 168px;flex:0 0 168px;height:168px;margin-bottom:12px}
+.note-panel{-webkit-flex:1 1 0;flex:1 1 0;position:relative;padding-bottom:27px}.timer-panel{-webkit-flex:1 1 0;flex:1 1 0;margin-left:12px}
+.subtle{font-size:10px;color:#7189a5}.subtle.error{color:#efba8a}
+#note{display:block;resize:none;border:0;background:transparent;color:#d8e3ef;width:100%;height:89px;padding:3px 15px 8px;font-size:14px;line-height:1.65;-webkit-appearance:none;border-radius:0;-webkit-user-select:text;user-select:text}
+#note::placeholder{color:#536b85}#note::-webkit-input-placeholder{color:#536b85}
+#note:focus{outline:none}.note-hint{font-size:10px;color:#536b85;position:absolute;bottom:11px;left:15px}#note-done{display:none}
+.timer-presets{display:-webkit-flex;display:flex}.timer-presets button{border:0;background:transparent;color:#758da9;font-size:12px;padding:4px 8px;margin-left:3px;border-radius:5px;min-height:32px;min-width:44px}.timer-presets .selected{color:#b8d1d9;background:#253546}
+.timer-main{padding:4px 15px 12px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between}
+.timer-time{font-size:50px;line-height:61px;letter-spacing:-1.5px;font-weight:400;font-variant-numeric:tabular-nums}.timer-state{font-size:11px;color:#7d94ae}.timer-time.done{color:#e8bd7c}
+.timer-actions{display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;min-width:104px;margin-left:12px}
+.primary-button{border:0;color:#12352c;background:#a3e8d2;border-radius:8px;min-height:44px;font-size:13px;font-weight:600;padding:6px 15px}
+.primary-button:active{background:#82cdb5}.quiet-button{border:0;color:#849bb6;background:transparent;padding:7px 10px;margin-top:3px;font-size:10px}
+.footer{-webkit-flex:0 0 18px;flex:0 0 18px;height:18px;display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between;-webkit-align-items:center;align-items:center;font-size:10px;color:#667e99}
+.footer-right{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center}#refresh{font-size:10px;padding:0;border:0;background:transparent;color:#9eb0c7;margin-left:17px}#refresh span{font-size:14px;margin-left:4px}
+body.note-editing:after{content:"";position:fixed;left:0;top:0;right:0;bottom:0;background:rgba(6,10,16,.85);z-index:10}
+body.note-editing #note-panel{position:fixed;left:18px;right:18px;top:18px;bottom:18px;height:auto;width:auto;z-index:20;background:#151e2b}
+body.note-editing #note-panel .panel-heading{height:52px}
+body.note-editing #note{position:absolute;left:0;right:0;top:56px;bottom:40px;width:100%;height:calc(100% - 96px);font-size:17px;padding:12px 18px}
+body.note-editing #note-done{display:block;border:1px solid #456e60;border-radius:7px;padding:5px 15px;background:#203b31;color:#b7edd8;font-size:13px;margin-left:14px}
+body.note-editing #note-status{margin-left:auto}
+@media(max-height:720px){
+#app{padding:14px 20px}.hero{height:94px;-webkit-flex-basis:94px;flex-basis:94px;margin-bottom:11px}.clock-line{height:61px;line-height:61px}#clock{font-size:63px}.date{font-size:12px}
+.metrics{height:106px;-webkit-flex-basis:106px;flex-basis:106px;margin-bottom:10px}.metric-card{padding:10px 12px 8px}.metric-number{font-size:31px;height:37px;line-height:37px}.meter{margin:3px 0 6px}.metric-detail{font-size:9px}.network-line{margin-top:2px;height:25px;line-height:25px}.network-line strong{font-size:23px}.network-line.upload strong{font-size:16px}.network-line.upload{margin-bottom:3px}
+.trends{min-height:138px;margin-bottom:10px}.tools{height:148px;-webkit-flex-basis:148px;flex-basis:148px;margin-bottom:9px}.panel-heading{height:39px;padding-top:11px}#note{height:74px}.timer-main{padding-top:0}.timer-time{font-size:43px;line-height:52px}.timer-state{font-size:10px}.chart-wrap{top:42px;bottom:27px}.weather-temp{font-size:43px}.weather-icon{font-size:37px}
+}

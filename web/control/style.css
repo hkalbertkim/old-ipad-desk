@@ -1,0 +1,417 @@
+/* MP Remote — Porcelain/Blue and Ink/Amber.
+   iPad mini1 / Safari 9: explicit theme rules, prefixed flex, no motion. */
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;width:100%;height:100%}
+body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:15px;line-height:1.35;-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
+button,input{font:inherit}
+button{cursor:pointer;-webkit-appearance:none;appearance:none;min-height:44px;border:1px solid transparent;font-weight:600}
+button:disabled{opacity:.45;cursor:default}
+button:focus,input:focus,a:focus{outline:none}
+html[data-input="keyboard"] button:focus,html[data-input="keyboard"] input:focus,html[data-input="keyboard"] a:focus{outline:2px solid #ffbf3d;outline-offset:3px}
+a{text-decoration:none}
+.hidden{display:none!important}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.eyebrow,.section-kicker,.home-hint{display:none}
+
+/* Three unboxed groups share equal spacing: clock, dashboard weather, event. */
+#remote-app{width:100%;max-width:1280px;min-height:100%;height:100%;margin:0 auto;padding:20px 22px;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column}
+.hero{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-flex:0 0 88px;flex:0 0 88px;min-height:88px;margin-bottom:14px}
+h1{font-size:34px;font-weight:700;letter-spacing:-1.1px;line-height:1.08;margin:0 0 5px}
+.hero p{margin:0;font-size:17px;line-height:1.3}
+.context-overview{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-flex:0 0 404px;flex:0 0 404px;min-width:0;text-align:center}
+.context-clock{-webkit-flex:0 0 136px;flex:0 0 136px;min-width:0;padding:0;text-align:center}
+#remote-clock{display:block;font-size:46px;font-weight:700;letter-spacing:-1.5px;line-height:1.05;white-space:nowrap;font-variant-numeric:tabular-nums}
+#remote-date{font-size:14px;font-weight:400;line-height:1.3;margin:7px 0 0;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.context-weather{-webkit-flex:0 0 240px;flex:0 0 240px;min-width:0;margin-left:28px;text-align:center}
+#remote-weather{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;min-height:44px;font-size:14px;line-height:1.2;white-space:nowrap}
+#remote-weather-icon{display:block;-webkit-flex:0 0 32px;flex:0 0 32px;width:32px;height:32px;margin-right:9px;font-size:32px;line-height:1}
+.remote-weather-glyph{display:block;width:1em;height:1em;fill:currentColor}
+#remote-temperature{font-size:36px;font-weight:600;letter-spacing:-.6px;line-height:1;white-space:nowrap;-webkit-flex:0 0 auto;flex:0 0 auto;margin-right:10px}
+.remote-weather-copy{-webkit-flex:0 1 auto;flex:0 1 auto;min-width:0;text-align:center}
+#remote-weather-summary{display:block;font-size:15px;font-weight:600;line-height:18px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#remote-weather-detail{display:block;font-size:11px;font-weight:400;line-height:15px;margin-top:3px;white-space:nowrap}
+#remote-weather-detail:empty{display:none}
+#remote-location{font-size:13px;font-weight:400;line-height:17px;margin:4px 0 0;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#remote-weather-next{font-size:11px;font-weight:400;line-height:14px;margin:3px 0 0;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#remote-weather-next:empty{display:none}
+.context-next{-webkit-flex:1 1 0;flex:1 1 0;min-width:0;margin-left:28px;text-align:left}
+.context-next-heading{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;min-height:28px;margin-bottom:6px;min-width:0}
+.context-next-labels{display:-webkit-flex;display:flex;-webkit-align-items:baseline;align-items:baseline;-webkit-flex:1 1 auto;flex:1 1 auto;min-width:0}
+.hero .context-next-label{font-size:13px;font-weight:600;line-height:1.3;margin:0;white-space:nowrap}
+#remote-event-day{font-size:13px;font-weight:400;line-height:1.3;margin:0 0 0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.context-event-row{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;min-width:0;min-height:44px}
+#remote-event-time{-webkit-flex:0 0 88px;flex:0 0 88px;min-width:0;margin:0 16px 0 0;font-size:32px;font-weight:700;letter-spacing:-.7px;line-height:1.1;white-space:nowrap;font-variant-numeric:tabular-nums}
+#remote-event-time[data-all-day="true"]{font-size:18px;font-weight:600;letter-spacing:0;line-height:1.25}
+.context-event-copy{-webkit-flex:1 1 0;flex:1 1 0;min-width:0}
+#remote-event{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;max-height:36px;overflow:hidden;font-size:15px;font-weight:600;line-height:18px;margin:0;word-wrap:break-word}
+#remote-event-detail{font-size:12px;font-weight:400;line-height:16px;margin:2px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.context-authorize{display:inline-block;min-height:44px;height:44px;padding:8px 0;border:0;background:transparent;font-size:14px;font-weight:600;line-height:1.2;text-align:left}
+.hero-tools{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:flex-end;justify-content:flex-end;-webkit-flex:0 0 auto;flex:0 0 auto;height:28px;margin-left:16px}
+.connection{display:inline-block;border:1px solid transparent;border-radius:18px;padding:6px 9px;font-size:11px;font-weight:600;line-height:1.25;white-space:nowrap}
+.connection i{display:inline-block;width:6px;height:6px;border-radius:50%;background:currentColor;margin-right:6px;vertical-align:1px}
+.theme-controls{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-flex:0 0 auto;flex:0 0 auto;margin-left:10px}
+.theme-icon{display:block;width:18px;height:18px;-webkit-flex:0 0 18px;flex:0 0 18px}
+.theme-toggle{position:relative;display:block;min-width:44px;width:44px;min-height:44px;height:44px;margin:0;padding:0;border:0;border-radius:8px;background:transparent;-webkit-flex:0 0 44px;flex:0 0 44px;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+.theme-switch-track{position:absolute;display:block;top:12px;left:4px;width:36px;height:20px;border-radius:12px}
+.theme-switch-thumb{position:absolute;display:block;top:3px;left:3px;width:14px;height:14px;border-radius:50%}
+.hero-links{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;min-height:44px;margin-right:16px}
+.context-settings{display:inline-block;min-height:44px;padding:0 8px;border:0;background:transparent;font-size:14px;font-weight:600;line-height:44px;margin-right:12px}
+.dashboard-link{display:inline-block;font-size:14px;font-weight:600;line-height:44px;min-height:44px}
+.footer-actions{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-flex:0 0 auto;flex:0 0 auto}
+.footer .context-settings{border:0;background:transparent;padding:0 8px;font-size:14px;line-height:44px}
+html[data-theme="dark"] #remote-weather-icon{color:#ffcf70}
+html[data-theme="light"] #remote-weather-icon{color:#a96c00}
+html[data-theme="dark"] #remote-weather-detail,html[data-theme="dark"] #remote-weather-next{color:#c6c0b5}
+html[data-theme="light"] #remote-weather-detail,html[data-theme="light"] #remote-weather-next{color:#555961}
+html[data-theme="dark"] .footer .context-settings{background:transparent;border-color:transparent;color:#ffbf3d}
+html[data-theme="light"] .footer .context-settings{background:transparent;border-color:transparent;color:#0064d9}
+
+/* Shared layout and type. The functional groups keep their original positions. */
+.panel{border:1px solid;border-radius:14px;min-width:0}
+.controls{-webkit-flex:1 1 auto;flex:1 1 auto;min-height:0;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column}
+.control-layout{display:-webkit-flex;display:flex;-webkit-flex:1 1 auto;flex:1 1 auto;min-height:460px}
+.music-panel{-webkit-flex:1.2 1 0;flex:1.2 1 0;padding:17px 19px 14px;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column}
+.side-column{-webkit-flex:1 1 0;flex:1 1 0;margin-left:14px;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;min-width:0}
+.panel-heading{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;min-height:44px;padding-bottom:8px;border-bottom:1px solid;-webkit-flex:0 0 auto;flex:0 0 auto}
+h2{font-size:24px;margin:0;font-weight:700;letter-spacing:-.55px;line-height:1.15}
+.quiet-button{border:1px solid;border-radius:10px;font-size:14px;padding:8px 12px;font-weight:600;white-space:nowrap}
+.music-header-actions{display:-webkit-flex;display:flex;margin-left:10px}
+.music-header-actions button+button{margin-left:8px}
+.music-header-actions button{padding-left:10px;padding-right:10px;font-size:13px}
+.now-playing{-webkit-flex:1 1 auto;flex:1 1 auto;min-height:146px;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;-webkit-justify-content:center;justify-content:center;padding:12px 0 8px}
+.music-state{font-size:15px;font-weight:600;line-height:1.2;margin-bottom:7px}
+h3{font-size:40px;line-height:1.1;font-weight:700;letter-spacing:-.9px;margin:0 0 5px;max-height:89px;overflow:hidden;word-wrap:break-word;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;-webkit-flex-shrink:0;flex-shrink:0}
+.track-artist{font-size:18px;font-weight:600;line-height:1.25;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track-album{font-size:15px;line-height:1.3;margin:3px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:20px}
+.progress{margin-bottom:11px;-webkit-flex:0 0 auto;flex:0 0 auto}
+.progress-track,.volume-track{height:7px;border-radius:5px;overflow:hidden}
+.progress-track>span,.volume-track>span{display:block;height:100%;width:0;border-radius:5px}
+.progress-time{display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between;font-size:14px;line-height:1.2;margin-top:6px;font-variant-numeric:tabular-nums}
+.transport{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-flex:0 0 auto;flex:0 0 auto;min-height:52px;margin-bottom:10px}
+.transport-side{border:1px solid;border-radius:10px;-webkit-flex:1 1 0;flex:1 1 0;font-size:16px;font-weight:700;height:50px}
+.primary-button{font-weight:700;border:1px solid transparent;border-radius:10px;padding:10px 18px}
+.play-button{-webkit-flex:1.45 1 0;flex:1.45 1 0;margin:0 9px;height:52px;font-size:19px}
+.playback-options{display:-webkit-flex;display:flex;-webkit-flex:0 0 auto;flex:0 0 auto;margin:0 0 12px}
+.option-button{-webkit-flex:1 1 0;flex:1 1 0;min-height:44px;border:1px solid;border-radius:9px;font-size:15px;font-weight:600;padding:8px 10px}
+.option-button+.option-button{margin-left:10px}
+.music-volume{border-top:1px solid;padding-top:10px;-webkit-flex:0 0 auto;flex:0 0 auto}
+.volume-label{display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between;font-size:15px;font-weight:700;line-height:1.3}
+.volume-label strong{font-size:16px;font-weight:700;font-variant-numeric:tabular-nums}
+.volume-controls{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;margin-top:8px}
+.volume-controls button{position:relative;padding:0;line-height:1;text-align:center;min-width:58px;width:58px;height:50px;font-size:29px;font-weight:600;border:1px solid;border-radius:10px;-webkit-flex:0 0 58px;flex:0 0 58px;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+/* An inner flex box keeps both glyphs centered in iOS 9 Safari. */
+.volume-controls button>span{position:absolute;left:0;right:0;top:0;bottom:0;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;line-height:1;text-align:center;font-family:Arial,sans-serif}
+.volume-track{-webkit-flex:1 1 auto;flex:1 1 auto;margin:0 14px}
+.music-notice{margin-top:6px;min-height:18px;-webkit-flex:0 0 auto;flex:0 0 auto}
+.music-notice p{font-size:12px;line-height:1.4;margin:0}
+.permission-button{display:block;border:1px solid;border-radius:9px;font-size:13px;padding:8px 12px;margin-top:8px;width:100%;min-height:44px}
+.audio-panel{padding:12px 16px;min-height:124px;-webkit-flex:0 0 124px;flex:0 0 124px}
+.audio-panel .panel-heading{height:44px;min-height:44px;padding-bottom:0;border-bottom:0}
+.audio-panel .volume-controls{height:50px;margin-top:4px}
+.audio-volume-center{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-flex:1 1 0;flex:1 1 0;min-width:0;margin:0 12px}
+.audio-volume-readout{-webkit-flex:0 0 auto;flex:0 0 auto;white-space:nowrap;line-height:1}
+.audio-volume-readout strong{font-size:28px;font-weight:700;letter-spacing:-.7px;line-height:1;font-variant-numeric:tabular-nums}
+.audio-volume-readout>span{font-size:16px;font-weight:600;margin-left:2px;line-height:1}
+.audio-volume-center .volume-track{height:4px;margin:0 0 0 12px}
+.apps-panel{padding:12px 16px;margin-top:12px;-webkit-flex:1 1 auto;flex:1 1 auto;min-height:0;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;overflow:auto;-webkit-overflow-scrolling:touch}
+.apps-panel .panel-heading{min-height:36px;padding-bottom:0}
+.app-list{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;-webkit-flex:1 0 auto;flex:1 0 auto;min-height:284px;-webkit-align-content:space-between;align-content:space-between;margin:8px -4px 0}
+/* Fixed line height centers bare button text in iOS 9 without button flex support. */
+.app-button{display:block;width:calc(33.333% - 8px);height:44px;min-height:44px;margin:0 4px 4px;padding:0 5px;border:1px solid;border-radius:10px;font-size:17px;font-weight:700;line-height:42px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;touch-action:manipulation}
+.app-button:nth-last-child(-n+3){margin-bottom:0}
+.apps-empty{font-size:14px;margin-top:20px}
+.footer{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;min-height:44px;-webkit-flex:0 0 44px;flex:0 0 44px;margin-top:12px;font-size:13px}
+.footer>span{padding-right:10px;line-height:1.35}
+.footer button{border:1px solid;border-radius:9px;padding:8px 12px;font-size:13px;font-weight:600;white-space:nowrap}
+
+/* Music browsing shares the selected palette and keeps controls readable. */
+body.library-open{overflow:hidden}
+.library-overlay{position:fixed;left:0;right:0;top:0;bottom:0;z-index:100}
+.library-dialog{position:absolute;left:30px;right:30px;top:24px;bottom:24px;max-width:900px;margin:0 auto;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;overflow:hidden}
+.library-heading{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;padding:17px 22px 12px;-webkit-flex:0 0 auto;flex:0 0 auto}
+.library-heading h2{font-size:26px}
+.library-header-actions{display:-webkit-flex;display:flex;margin-left:12px}
+.library-header-actions button+button{margin-left:8px}
+.library-tabs{display:-webkit-flex;display:flex;-webkit-flex:0 0 auto;flex:0 0 auto;margin:0 22px 12px;border-bottom:1px solid}
+.library-tab{-webkit-flex:1 1 0;flex:1 1 0;min-width:0;background:transparent;border:0;border-bottom:3px solid transparent;border-radius:0;font-size:15px;font-weight:600;min-height:44px;padding:8px 10px}
+.library-search-row{display:-webkit-flex;display:flex;-webkit-flex:0 0 auto;flex:0 0 auto;padding:0 22px 10px}
+.library-search-row input{-webkit-flex:1 1 0;flex:1 1 0;min-width:0;width:100%;height:44px;border:1px solid;border-radius:9px;padding:9px 12px;font-size:15px;-webkit-appearance:none;appearance:none}
+.library-search-row button{margin-left:9px;min-width:60px}
+.library-context{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-flex:0 0 auto;flex:0 0 auto;padding:0 22px 9px}
+.library-context>span{-webkit-flex:1 1 0;flex:1 1 0;min-width:0;padding:0 12px;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.library-context .primary-button{min-height:44px;padding:8px 14px;font-size:14px;white-space:nowrap}
+.library-summary{padding:0 22px;margin:0 0 10px;min-height:19px;font-size:13px;line-height:1.4;-webkit-flex:0 0 auto;flex:0 0 auto}
+.library-list{padding:0 22px;overflow:auto;-webkit-overflow-scrolling:touch;-webkit-flex:1 1 auto;flex:1 1 auto;min-height:0}
+.library-track{display:block;text-align:left;width:100%;min-height:70px;border-radius:9px;padding:12px;border:1px solid;margin:0 0 9px}
+.library-track-title{display:block;font-size:16px;font-weight:600;line-height:1.35;padding-right:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.library-track-subtitle{display:block;font-size:13px;font-weight:400;margin-top:5px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.library-track-duration{float:right;min-width:45px;text-align:right;font-size:13px;font-weight:400;padding-top:3px}
+.library-tiles{display:block;font-size:0}
+.library-tile{display:inline-block;vertical-align:top;width:calc(50% - 5px);min-height:82px;margin:0 0 10px;padding:13px 14px;border:1px solid;border-radius:10px;text-align:left;font-size:15px}
+.library-tile:nth-child(odd){margin-right:10px}
+.library-pagination{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;-webkit-flex:0 0 auto;flex:0 0 auto;border-top:1px solid;padding:9px 22px 0;margin-top:4px}
+.library-pagination>span{font-size:13px;padding:0 12px}
+.library-pagination button{min-width:90px}
+.library-footer{font-size:12px;line-height:1.4;padding:7px 22px 12px;margin:0;-webkit-flex:0 0 auto;flex:0 0 auto}
+
+/* Meeting settings remain local to this remote. Alerts sit above music browsing. */
+.reminders-settings{position:fixed;z-index:160;bottom:78px;right:22px;width:340px;max-width:calc(100% - 44px);max-height:calc(100% - 124px);padding:20px;border:1px solid transparent;border-radius:14px;overflow:auto;-webkit-overflow-scrolling:touch;outline:none;box-shadow:0 12px 36px rgba(0,0,0,.2)}
+.reminders-settings-heading{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;min-height:44px}
+.reminders-settings-heading h2{font-size:22px;line-height:1.2;margin-right:12px}
+.reminders-settings-heading button{font-size:13px;padding-left:10px;padding-right:10px}
+.reminders-setting-help{font-size:14px;line-height:1.45;margin:10px 0 14px}
+.reminders-setting-row{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;min-height:52px}
+.reminders-setting-row label{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-flex:1 1 auto;flex:1 1 auto;min-height:44px;padding:8px 12px 8px 0;font-size:15px;font-weight:600;line-height:1.3;cursor:pointer}
+.reminders-setting-row input[type="checkbox"]{display:block;-webkit-appearance:checkbox;appearance:checkbox;width:22px;height:22px;margin:11px 2px 11px 10px;-webkit-flex:0 0 22px;flex:0 0 22px;cursor:pointer}
+.reminders-tone-row{margin:12px 0}
+.reminders-tone-row>label{display:block;margin:0 0 8px;font-size:15px;font-weight:600;line-height:1.3}
+.reminders-tone-controls{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center}
+.reminders-tone-select{position:relative;-webkit-flex:1 1 0;flex:1 1 0;min-width:0}
+.reminders-tone-select:after{content:"";position:absolute;right:14px;top:17px;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;-webkit-transform:rotate(45deg);transform:rotate(45deg);pointer-events:none}
+#reminders-tone{display:block;width:100%;height:44px;min-height:44px;margin:0;padding:8px 34px 8px 12px;border:1px solid transparent;border-radius:10px;font:inherit;font-size:16px;line-height:1.25;-webkit-appearance:none;appearance:none;cursor:pointer}
+#reminders-tone:focus{outline:none}
+html[data-input="keyboard"] #reminders-tone:focus{outline:2px solid #ffbf3d;outline-offset:3px}
+#reminders-tone:disabled{opacity:.45;cursor:default}
+#reminders-preview{-webkit-flex:0 0 auto;flex:0 0 auto;min-height:44px;margin-left:8px;padding:10px;font-size:13px}
+.reminders-tone-status{font-size:13px;line-height:1.4;margin:8px 0 0}
+.reminders-tone-status:empty{display:none}
+.reminders-setting-status{font-size:13px;line-height:1.45;margin:10px 0 16px;min-height:19px}
+.reminders-settings-actions{display:-webkit-flex;display:flex;-webkit-align-items:stretch;align-items:stretch}
+.reminders-settings-actions button{-webkit-flex:1 1 0;flex:1 1 0;min-width:0;min-height:44px;font-size:14px;padding:10px}
+.reminders-settings-actions button+button{margin-left:10px}
+.meeting-alert-overlay{position:fixed;z-index:200;left:0;right:0;top:0;bottom:0;padding:24px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;overflow:auto;-webkit-overflow-scrolling:touch;outline:none}
+.meeting-alert-dialog{width:100%;max-width:560px;max-height:100%;padding:26px;border:1px solid transparent;border-radius:16px;overflow:auto;-webkit-overflow-scrolling:touch}
+.meeting-alert-kicker{font-size:13px;font-weight:600;line-height:1.3;margin:0 0 10px}
+#meeting-alert-heading{font-size:28px;font-weight:700;line-height:1.15;letter-spacing:-.6px;margin:0 0 22px}
+.meeting-alert-title{font-size:23px;font-weight:700;line-height:1.25;word-wrap:break-word;margin:0 0 8px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;max-height:3.75em;overflow:hidden}
+.meeting-alert-time{font-size:16px;line-height:1.4;margin:0}
+.meeting-alert-sound{font-size:14px;line-height:1.45;min-height:20px;margin:18px 0}
+.meeting-alert-actions{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap}
+.meeting-alert-actions button{min-height:48px;font-size:16px;padding:11px 14px}
+#meeting-alert-stop,#meeting-alert-dismiss{-webkit-flex:1 1 0;flex:1 1 0;min-width:0}
+#meeting-alert-dismiss{margin-left:10px}
+#meeting-alert-silence{-webkit-flex:1 1 100%;flex:1 1 100%;width:100%;margin-top:10px;font-size:14px}
+.meeting-alert-help{font-size:13px;line-height:1.45;margin:14px 0 0}
+
+/* Ink / Amber. Explicit values keep the theme usable in Safari 9. */
+html[data-theme="dark"],html[data-theme="dark"] body{background:#101113;color:#f7f4ee}
+html[data-theme="dark"] a{color:#ffbf3d}
+html[data-theme="dark"] .hero p,html[data-theme="dark"] .track-album,html[data-theme="dark"] .progress-time,html[data-theme="dark"] .apps-empty,html[data-theme="dark"] .footer,html[data-theme="dark"] .library-summary,html[data-theme="dark"] .library-footer,html[data-theme="dark"] .library-track-subtitle,html[data-theme="dark"] .library-track-duration,html[data-theme="dark"] .library-pagination>span{color:#c6c0b5}
+html[data-theme="dark"] .connection{background:#203e2a;border-color:transparent;color:#dcf8e2}
+html[data-theme="dark"] .connection.waiting{background:#2b2b2d;border-color:transparent;color:#d2d2d5}
+html[data-theme="dark"] .connection.offline{background:#442f20;border-color:transparent;color:#f4c397}
+html[data-theme="dark"] .panel{background:#1d1e20;border-color:transparent}
+html[data-theme="dark"] .panel-heading,html[data-theme="dark"] .music-volume,html[data-theme="dark"] .library-tabs,html[data-theme="dark"] .library-pagination{border-color:transparent}
+html[data-theme="dark"] .quiet-button,html[data-theme="dark"] .transport-side,html[data-theme="dark"] .option-button,html[data-theme="dark"] .volume-controls button,html[data-theme="dark"] .app-button,html[data-theme="dark"] .footer button,html[data-theme="dark"] .library-track,html[data-theme="dark"] .library-tile{background:#2b2d31;border-color:transparent;color:#f7f4ee}
+html[data-theme="dark"] .quiet-button:active,html[data-theme="dark"] .transport-side:active,html[data-theme="dark"] .volume-controls button:active,html[data-theme="dark"] .app-button:active,html[data-theme="dark"] .footer button:active,html[data-theme="dark"] .library-track:active,html[data-theme="dark"] .library-tile:active{background:#3d3e42;border-color:transparent}
+html[data-theme="dark"] .app-button.running,html[data-theme="dark"] .app-button.selected{background:#45413a;border-color:transparent;color:#ffcf70}
+html[data-theme="dark"] .app-button.running:active,html[data-theme="dark"] .app-button.selected:active{background:#554e41;color:#ffe1a6}
+html[data-theme="dark"] .primary-button{background:#ffbf3d;color:#16120b}
+html[data-theme="dark"] .primary-button:active{background:#e8a728}
+html[data-theme="dark"] .music-state{color:#c6c0b5}
+html[data-theme="dark"] .music-state.playing{color:#ffbf3d}
+html[data-theme="dark"] .progress-track,html[data-theme="dark"] .volume-track{background:#434448}
+html[data-theme="dark"] .progress-track>span,html[data-theme="dark"] .volume-track>span{background:#ffbf3d}
+html[data-theme="dark"] .option-button.active,html[data-theme="dark"] .library-tab.active{color:#ffbf3d;background:#3d321a;border-color:transparent}
+html[data-theme="dark"] .audio-panel .quiet-button.active{color:#ffbf3d;background:#3d321a;border-color:transparent}
+html[data-theme="dark"] .volume-controls button:disabled{color:#aaa59a;background:#252629;border-color:transparent}
+html[data-theme="dark"] .music-notice p,html[data-theme="dark"] .footer.error{color:#f4c397}
+html[data-theme="dark"] .permission-button{color:#f4c397;background:#442f20;border-color:transparent}
+html[data-theme="dark"] .theme-toggle{background:transparent;color:#ffbf3d}
+html[data-theme="dark"] .theme-sun{color:#9b9994}
+html[data-theme="dark"] .theme-moon{color:#ffbf3d}
+html[data-theme="dark"] .theme-switch-track{background:#ffbf3d}
+html[data-theme="dark"] .theme-switch-thumb{background:#16120b;left:19px}
+html[data-theme="dark"] .library-overlay{background:rgba(4,5,7,.88)}
+html[data-theme="dark"] .library-tab{color:#c6c0b5}
+html[data-theme="dark"] .library-tab.active{border-bottom-color:transparent}
+html[data-theme="dark"] .library-search-row input{background:#141517;color:#f7f4ee;border-color:transparent}
+html[data-theme="dark"] .library-search-row input::-webkit-input-placeholder{color:#b5afa5}
+html[data-theme="dark"] .library-context>span{color:#f7f4ee}
+html[data-theme="dark"] #remote-weather{color:#f7f4ee}
+html[data-theme="dark"] #remote-date,html[data-theme="dark"] #remote-location,html[data-theme="dark"] #remote-event-day,html[data-theme="dark"] #remote-event-detail,html[data-theme="dark"] #remote-weather-summary{color:#c6c0b5}
+html[data-theme="dark"] #remote-event-time,html[data-theme="dark"] #remote-event{color:#f7f4ee}
+html[data-theme="dark"] .context-authorize,html[data-theme="dark"] .context-settings{color:#ffbf3d}
+html[data-theme="dark"] .reminders-settings{background:#1d1e20;border-color:transparent;color:#f7f4ee;box-shadow:0 14px 38px rgba(0,0,0,.45)}
+html[data-theme="dark"] #reminders-tone{background:#2b2d31;border-color:transparent;color:#f7f4ee}
+html[data-theme="dark"] .reminders-tone-status{color:#c6c0b5}
+html[data-theme="dark"] .reminders-setting-help,html[data-theme="dark"] .reminders-setting-status,html[data-theme="dark"] .meeting-alert-time,html[data-theme="dark"] .meeting-alert-sound,html[data-theme="dark"] .meeting-alert-help{color:#c6c0b5}
+html[data-theme="dark"] .meeting-alert-overlay{background:rgba(4,5,7,.82)}
+html[data-theme="dark"] .meeting-alert-kicker{color:#ffbf3d}
+
+/* Porcelain / Blue. */
+html[data-theme="light"],html[data-theme="light"] body{background:#f2f3f6;color:#161719}
+html[data-theme="light"] a{color:#0064d9}
+html[data-theme="light"] button:focus,html[data-theme="light"] input:focus,html[data-theme="light"] a:focus{outline-color:#0064d9}
+html[data-theme="light"] .hero p,html[data-theme="light"] .track-album,html[data-theme="light"] .progress-time,html[data-theme="light"] .apps-empty,html[data-theme="light"] .footer,html[data-theme="light"] .library-summary,html[data-theme="light"] .library-footer,html[data-theme="light"] .library-track-subtitle,html[data-theme="light"] .library-track-duration,html[data-theme="light"] .library-pagination>span{color:#555961}
+html[data-theme="light"] .connection{background:#daf5df;border-color:#c8eccc;color:#176a2b}
+html[data-theme="light"] .connection.waiting{background:#e6e8ec;border-color:#ccd0d6;color:#50555e}
+html[data-theme="light"] .connection.offline{background:#fff0de;border-color:#e2c6a3;color:#824710}
+html[data-theme="light"] .panel{background:#fff;border-color:#d5d8de}
+html[data-theme="light"] .panel-heading,html[data-theme="light"] .music-volume,html[data-theme="light"] .library-tabs,html[data-theme="light"] .library-pagination{border-color:#d5d8de}
+html[data-theme="light"] .quiet-button,html[data-theme="light"] .transport-side,html[data-theme="light"] .option-button,html[data-theme="light"] .volume-controls button,html[data-theme="light"] .app-button,html[data-theme="light"] .footer button,html[data-theme="light"] .library-track,html[data-theme="light"] .library-tile{background:#eaecf0;border-color:#eaecf0;color:#161719}
+html[data-theme="light"] .quiet-button,html[data-theme="light"] .footer button{color:#0064d9}
+html[data-theme="light"] .quiet-button:active,html[data-theme="light"] .transport-side:active,html[data-theme="light"] .volume-controls button:active,html[data-theme="light"] .app-button:active,html[data-theme="light"] .footer button:active,html[data-theme="light"] .library-track:active,html[data-theme="light"] .library-tile:active{background:#dce5f1;border-color:#9bbbe0}
+html[data-theme="light"] .app-button.running,html[data-theme="light"] .app-button.selected{background:#d5e7ff;border-color:#d5e7ff;color:#0057bb}
+html[data-theme="light"] .app-button.running:active,html[data-theme="light"] .app-button.selected:active{background:#bdd8fa;border-color:#bdd8fa;color:#004fae}
+html[data-theme="light"] .primary-button{background:#0064d9;color:#fff}
+html[data-theme="light"] .primary-button:active{background:#0053b8}
+html[data-theme="light"] .music-state{color:#555961}
+html[data-theme="light"] .music-state.playing{color:#16752a}
+html[data-theme="light"] .progress-track,html[data-theme="light"] .volume-track{background:#d7d9df}
+html[data-theme="light"] .progress-track>span,html[data-theme="light"] .volume-track>span{background:#0064d9}
+html[data-theme="light"] .option-button.active,html[data-theme="light"] .library-tab.active{color:#0057bb;background:#d5e7ff;border-color:#d5e7ff}
+html[data-theme="light"] .audio-panel .quiet-button.active{color:#0057bb;background:#d5e7ff;border-color:#b3cff3}
+html[data-theme="light"] .volume-controls button:disabled{color:#737780;background:#e7e9ed;border-color:#d8dbe1}
+html[data-theme="light"] .music-notice p,html[data-theme="light"] .footer.error{color:#824710}
+html[data-theme="light"] .permission-button{color:#824710;background:#fff0de;border-color:#e2c6a3}
+html[data-theme="light"] .theme-toggle{background:transparent;color:#0064d9}
+html[data-theme="light"] .theme-sun{color:#0064d9}
+html[data-theme="light"] .theme-moon{color:#737780}
+html[data-theme="light"] .theme-switch-track{background:#0064d9}
+html[data-theme="light"] .theme-switch-thumb{background:#fff;left:3px}
+html[data-theme="light"] .library-overlay{background:rgba(43,47,55,.48)}
+html[data-theme="light"] .library-tab{color:#555961}
+html[data-theme="light"] .library-tab.active{border-bottom-color:#0064d9}
+html[data-theme="light"] .library-search-row input{background:#fff;color:#161719;border-color:#b9bec7}
+html[data-theme="light"] .library-search-row input::-webkit-input-placeholder{color:#646a73}
+html[data-theme="light"] .library-context>span{color:#161719}
+html[data-theme="light"] #remote-weather{color:#161719}
+html[data-theme="light"] #remote-date,html[data-theme="light"] #remote-location,html[data-theme="light"] #remote-event-day,html[data-theme="light"] #remote-event-detail,html[data-theme="light"] #remote-weather-summary{color:#555961}
+html[data-theme="light"] #remote-event-time,html[data-theme="light"] #remote-event{color:#161719}
+html[data-theme="light"] .context-authorize,html[data-theme="light"] .context-settings{color:#0064d9}
+html[data-theme="light"] .reminders-settings{background:#fff;border-color:#d5d8de;color:#161719}
+html[data-theme="light"] #reminders-tone{background:#eaecf0;border-color:#eaecf0;color:#161719}
+html[data-theme="light"] .reminders-tone-status{color:#555961}
+html[data-theme="light"][data-input="keyboard"] #reminders-tone:focus{outline-color:#0064d9}
+html[data-theme="light"] .reminders-setting-help,html[data-theme="light"] .reminders-setting-status,html[data-theme="light"] .meeting-alert-time,html[data-theme="light"] .meeting-alert-sound,html[data-theme="light"] .meeting-alert-help{color:#555961}
+html[data-theme="light"] .meeting-alert-overlay{background:rgba(43,47,55,.48)}
+html[data-theme="light"] .meeting-alert-kicker{color:#0064d9}
+
+/* Fill the launcher panel evenly; use taller targets when there is room. */
+@media(min-width:761px) and (min-height:732px){
+  .app-list{min-height:328px}
+  .app-button{height:48px;min-height:48px;line-height:46px;margin-bottom:8px}
+  .app-button:nth-last-child(-n+3){margin-bottom:0}
+}
+
+/* Safari toolbar height on the original landscape iPad. */
+@media(max-height:720px) and (min-width:761px){
+  #remote-app{padding:14px 20px}
+  .hero{-webkit-flex-basis:88px;flex-basis:88px;margin-bottom:10px}
+  .hero p{font-size:16px}
+  #remote-clock{font-size:46px}
+  .control-layout{min-height:460px}
+  .music-panel{padding:14px 18px 12px}
+  .now-playing{min-height:138px;padding:8px 0 6px}
+  h3{font-size:38px;max-height:85px}
+  .music-state{margin-bottom:5px}
+  .track-artist{font-size:17px}
+  .track-album{font-size:14px;min-height:19px}
+  .progress{margin-bottom:9px}
+  .transport{margin-bottom:8px}
+  .playback-options{margin-bottom:9px}
+  .music-volume{padding-top:8px}
+  .side-column{margin-left:12px}
+  .apps-panel h2{font-size:22px}
+  .app-button{font-size:16px}
+  .footer{margin-top:10px}
+  .library-dialog{top:18px;bottom:18px}
+  .library-heading{padding-top:12px}
+}
+@media(max-width:900px) and (min-width:761px){
+  .context-overview{-webkit-flex-basis:348px;flex-basis:348px}
+  .context-clock{-webkit-flex-basis:120px;flex-basis:120px}
+  .context-weather{-webkit-flex-basis:204px;flex-basis:204px;margin-left:24px}
+  #remote-clock{font-size:44px}
+  #remote-temperature{font-size:32px;margin-right:8px}
+  #remote-weather-icon{-webkit-flex-basis:28px;flex-basis:28px;width:28px;height:28px;font-size:28px;margin-right:7px}
+  .context-next{margin-left:24px}
+  .connection{font-size:11px;padding-left:8px;padding-right:8px}
+  .theme-controls{margin-left:8px}
+  h2{font-size:20px}
+  .music-header-actions button{font-size:12px;padding-left:8px;padding-right:8px}
+  .apps-panel h2{font-size:19px}
+  .app-button{font-size:16px}
+}
+@media(max-width:760px){
+  #remote-app{height:auto;min-height:100%;padding:18px}
+  .hero{display:block;-webkit-flex:0 0 auto;flex:0 0 auto;margin-bottom:16px}
+  h1{font-size:32px}
+  .hero p{font-size:16px}
+  .context-overview{width:100%;-webkit-flex-basis:auto;flex-basis:auto;-webkit-justify-content:center;justify-content:center}
+  .context-next{margin:14px 0 0}
+  .context-next-heading{-webkit-flex-wrap:wrap;flex-wrap:wrap}
+  .hero-tools{margin-left:8px}
+  .dashboard-link{font-size:14px}
+  .controls{min-height:0}
+  .control-layout{display:block;min-height:0}
+  .music-panel{min-height:510px;padding:17px}
+  .now-playing{min-height:154px}
+  .side-column{margin:14px 0 0;display:block}
+  .audio-panel{min-height:124px;padding:12px 16px}
+  .apps-panel{min-height:354px;margin-top:12px;padding:12px 16px}
+  .footer{margin-top:12px;min-height:52px}
+  .footer>span{font-size:12px}
+  .footer button{font-size:12px}
+  .footer{-webkit-flex-wrap:wrap;flex-wrap:wrap}
+  .footer>span{-webkit-flex:1 1 100%;flex:1 1 100%;margin-bottom:8px}
+  .footer-actions{width:100%;-webkit-justify-content:flex-end;justify-content:flex-end}
+  .reminders-settings{bottom:82px;right:18px;max-width:calc(100% - 36px);max-height:calc(100% - 104px)}
+}
+@media(max-width:480px){
+  #remote-app{padding:14px}
+  h1{font-size:30px}
+  h2{font-size:20px}
+  h3{font-size:29px;max-height:65px}
+  .hero p{font-size:15px}
+  .context-clock{-webkit-flex-basis:132px;flex-basis:132px}
+  #remote-clock{font-size:44px}
+  #remote-date,#remote-location{font-size:13px}
+  .context-weather{-webkit-flex-basis:204px;flex-basis:204px;margin-left:20px}
+  .connection{font-size:12px;padding-left:8px;padding-right:8px}
+  .music-panel{padding:15px;min-height:510px}
+  .music-panel .panel-heading h2{font-size:19px}
+  .music-header-actions{margin-left:6px}
+  .music-header-actions button{font-size:12px;padding:7px 8px}
+  .music-header-actions button+button{margin-left:5px}
+  .track-artist{font-size:17px}
+  .track-album{font-size:14px}
+  .play-button{font-size:18px;margin-left:7px;margin-right:7px}
+  .transport-side,.option-button{font-size:14px}
+  .audio-panel,.apps-panel{padding-left:15px;padding-right:15px}
+  .app-button{font-size:16px;padding-left:3px;padding-right:3px}
+  .library-dialog{left:12px;right:12px;top:12px;bottom:12px}
+  .library-heading{padding:12px 14px 10px}
+  .library-heading h2{font-size:20px}
+  .library-header-actions{margin-left:8px}
+  .library-header-actions button{font-size:11px;padding:8px}
+  .library-header-actions button+button{margin-left:5px}
+  .library-tabs{margin-left:14px;margin-right:14px}
+  .library-tab{font-size:13px;padding-left:5px;padding-right:5px}
+  .library-search-row,.library-context{padding-left:14px;padding-right:14px}
+  .library-summary{padding-left:14px;padding-right:14px}
+  .library-list{padding:0 14px}
+  .library-tile{width:100%;min-height:76px}
+  .library-tile:nth-child(odd){margin-right:0}
+  .library-context>span{padding:0 8px;font-size:13px}
+  .library-context .primary-button{font-size:12px;padding:8px 10px}
+  .library-pagination{padding-left:14px;padding-right:14px}
+  .library-pagination button{min-width:76px;font-size:12px}
+  .library-pagination>span{font-size:12px;padding:0 8px}
+  .library-footer{padding-left:14px;padding-right:14px}
+  .reminders-settings{right:14px;width:340px;max-width:calc(100% - 28px);padding:17px}
+  .meeting-alert-overlay{padding:14px}
+  .meeting-alert-dialog{padding:22px 20px}
+  #meeting-alert-heading{font-size:26px;margin-bottom:20px}
+  .meeting-alert-title{font-size:21px}
+}
+
+/* Meeting alerts audio controls; Safari 9 supported native range input. */
+.reminders-volume-row{margin:12px 0 16px}
+.reminders-volume-row label{display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between;font-size:15px;font-weight:600;min-height:24px}
+#reminders-volume{display:block;width:100%;height:38px;margin:3px 0 0;accent-color:#087F6B}
+.reminders-audio-note{font-size:12px;line-height:1.45;margin:0 0 13px;color:#656F6A}
+#meeting-alert-enable{font-weight:700}
+html[data-theme="dark"] .reminders-audio-note{color:#B5C1BA}
+html[data-theme="dark"] #reminders-volume{accent-color:#67D9BE}

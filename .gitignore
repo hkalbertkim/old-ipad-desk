@@ -1,0 +1,35 @@
+# Private configuration and credentials
+config.json
+state.json
+control-auth.json
+control-ipc/
+calendar-ipc/
+*.token
+*.pem
+*.key
+.env
+.env.*
+
+# Runtime files and local test artifacts
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+logs/
+build/
+.playwright-cli/
+.impeccable/
+*.log
+
+# Locally generated icons, assets and local bundles
+web/control/assets/*.png
+web/control/assets/*.ico
+web/control/assets/*.jpg
+web/control/assets/*.jpeg
+web/fonts/*.woff
+web/fonts/*.woff2
+*.app/
+*.dmg
+*.pkg
+
+.local-apps/

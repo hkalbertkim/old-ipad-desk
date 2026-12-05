@@ -1,0 +1,463 @@
+/* Dayline Light – iPad mini 1 / Safari 9. Light-only candidate. */
+html,html[data-theme="light"],html[data-theme="dark"]{background:#F5F6F4;color:#171C1A}
+body{background:#F5F6F4!important;color:#171C1A!important;-webkit-text-size-adjust:100%}
+#remote-app.dayline{width:100%;max-width:none;min-height:100%;height:100%;padding:17px 22px 18px;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;overflow:hidden}
+.dayline button{touch-action:manipulation}
+.dl-header{-webkit-flex:0 0 224px;flex:0 0 224px;min-height:0}
+.dl-top{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;height:48px}
+#remote-date{font-size:25px;font-weight:600;letter-spacing:-.6px;margin:0}
+.dl-tools{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;gap:4px}
+.dl-icon{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;width:44px;height:44px;min-width:44px;min-height:44px;font-size:25px;color:#171C1A;background:transparent;border:0;padding:0}
+.dl-icon:active{background:#E5EFEB;border-radius:9px}
+.connection{max-width:130px;overflow:hidden;text-overflow:ellipsis;color:#087F6B;background:transparent!important;border:0!important;font-size:10px;padding:3px}
+.connection i{width:7px;height:7px}
+.dl-present{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;height:171px}
+.dl-clock{display:block;-webkit-flex:0 0 49%;flex:0 0 49%;font-weight:700;font-size:clamp(72px,11vw,128px);line-height:1.05;letter-spacing:-5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dl-weather{-webkit-flex:1 1 0;flex:1 1 0;padding-left:42px;border-left:1px solid #D9DEDA;min-width:0}
+#remote-weather{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:flex-start;justify-content:flex-start;white-space:nowrap;height:72px;color:#171C1A}
+#remote-weather-icon{width:60px;height:60px;-webkit-flex:0 0 60px;flex:0 0 60px;margin-right:14px;line-height:1;font-size:60px;color:#F1B80D!important}
+#remote-weather-icon svg{width:60px;height:60px;fill:currentColor}
+#remote-temperature{font-size:62px;font-weight:700;line-height:1;letter-spacing:-2px;margin-right:18px}
+#remote-weather-summary{font-size:27px;font-weight:600;white-space:nowrap}
+.dl-weather-fine{font-size:17px;line-height:1.3;color:#5B6560;white-space:nowrap;margin:2px 0 0}
+.dl-weather-fine #remote-weather-detail:not(:empty):before{content:" · "}
+.dl-weather-fine #remote-weather-detail{font-size:17px}
+.dl-next{-webkit-flex:0 0 142px;flex:0 0 142px;background:#E5EFEB;border-radius:18px;padding:14px 24px;margin:6px 0 14px;min-width:0}
+.dl-next-title{font-size:20px;font-weight:650;line-height:26px}
+.dl-next-body{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;min-height:76px}
+.dl-next .context-event-row{min-width:0;-webkit-flex:1 1 auto;flex:1 1 auto}
+.dl-next-time{font-size:52px;font-weight:700;line-height:1.1;letter-spacing:-1.5px;margin-right:28px;white-space:nowrap;border-right:1px solid #CFDBD5;padding-right:28px}
+.dl-next-copy{min-width:0;-webkit-flex:1 1 0;flex:1 1 0}
+#remote-event{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;max-height:58px;overflow:hidden;font-size:28px;font-weight:650;line-height:1.07;margin:0;word-wrap:break-word}
+#remote-event-detail{font-size:18px;color:#5B6560;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:6px 0 0}
+.dl-today-button{min-width:112px;height:52px;border-radius:28px;background:#087F6B;color:white;font-size:20px;font-weight:650;margin-left:18px;padding:0 18px}
+.dl-today-button span{font-size:26px;margin-left:5px}
+.dl-shortcuts{-webkit-flex:1 1 auto;flex:1 1 auto;min-height:130px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-around;justify-content:space-around}
+.dl-shortcut{display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;-webkit-flex:1 1 0;flex:1 1 0;min-width:0;min-height:116px;padding:6px;background:transparent;border:0;color:#171C1A;font-weight:650;font-size:17px}
+.dl-shortcut:active{background:#E5EFEB;border-radius:14px}
+.dl-app-icon{width:67px;height:67px;border-radius:18px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;font-size:40px;font-weight:700;margin-bottom:9px;box-shadow:0 1px 4px rgba(20,40,30,.08)}
+.dl-chrome{background:conic-gradient(#E84235 0 115deg,#F6CA2C 115deg 225deg,#30A65A 225deg 315deg,#E84235 315deg);color:#277ACB;-webkit-text-stroke:6px white;border-radius:50%}
+.dl-keynote{background:#078CDB;color:white}
+.dl-mail{background:#08A8D8;color:white}
+.dl-chatgpt{background:#fff;color:#141816;border:1px solid #E5E7E5}
+.dl-finder{background:#43B1ED;color:white}
+.dl-apps-icon{background:transparent;box-shadow:none;color:#087F6B;font-size:22px;line-height:.48;letter-spacing:3px}
+.dl-music{-webkit-flex:0 0 182px;flex:0 0 182px;min-height:0;background:#EBEEEB;border-radius:18px;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;padding:16px 19px;margin-top:8px;overflow:hidden}
+.dl-art{-webkit-flex:0 0 108px;flex:0 0 108px;width:108px;height:108px;border-radius:12px;background:#D3DED6;color:#087F6B;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;font-size:65px;overflow:hidden}
+.dl-track{-webkit-flex:1.35 1 0;flex:1.35 1 0;min-width:0;position:relative;padding:0 30px 0 17px}
+.dl-track .music-state{display:none}
+.dl-track h2{font-size:19px;line-height:1.13;font-weight:700;letter-spacing:-.35px;max-height:67px;margin:0 0 7px;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;word-wrap:break-word}
+#track-artist{font-size:17px;font-weight:400;line-height:1.2;margin:0 0 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#track-album{font-size:15px;color:#5B6560;line-height:1.2;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dl-track-detail{position:absolute;top:50%;right:0;transform:translateY(-50%);width:35px;min-width:35px;min-height:44px;font-size:31px;background:transparent;border:0;color:#171C1A}
+.dl-playback{-webkit-flex:1.35 1 0;flex:1.35 1 0;min-width:0;padding:0 18px 0 9px;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;-webkit-justify-content:center;justify-content:center}
+.dl-transport{display:-webkit-flex;display:flex;-webkit-justify-content:center;justify-content:center;-webkit-align-items:center;align-items:center}
+.dl-round{width:44px;height:48px;min-width:44px;min-height:48px;border-radius:28px;background:#DEE2DF;color:#171C1A;font-size:19px;padding:0}
+.dl-play{width:66px;height:66px;min-height:66px;min-width:66px;border-radius:50%;font-size:32px;background:#087F6B;color:white;margin:0 8px;font-weight:700;padding:0;text-align:center}
+.dl-play:active,.dl-today-button:active{background:#076855}
+.dl-playback .progress{margin:16px 0 0}
+.dl-playback .progress-track{height:6px;background:#CBD1CD}
+.dl-playback .progress-track span{background:#087F6B}
+.dl-playback .progress-time{color:#5B6560;font-size:14px;margin-top:6px}
+.dl-volume{-webkit-flex:1.15 1 0;flex:1.15 1 0;min-width:0;padding-left:20px;border-left:1px solid #D5DBD6}
+.dl-volume .volume-label{margin-bottom:9px;display:-webkit-flex;display:flex;-webkit-justify-content:space-between;justify-content:space-between;font-size:17px;font-weight:650;white-space:nowrap}
+.dl-volume .volume-controls{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center}
+.dl-volume .volume-controls button{height:44px;width:44px;min-width:44px;min-height:44px;border-radius:50%;background:#DEE2DF;color:#171C1A;font-size:26px;padding:0;line-height:1}
+.dl-volume .volume-track{-webkit-flex:1 1 auto;flex:1 1 auto;min-width:15px;margin:0 10px;height:7px;background:#CBD1CD}
+.dl-volume .volume-track span{background:#087F6B}
+.dl-aux{position:absolute;left:-10000px;top:0;width:1px;height:1px;overflow:hidden}
+.dl-aux .footer{display:block}
+#dl-allapps,#dl-today{position:absolute;top:0;left:0;width:100%;height:100%;background:#F5F6F4;z-index:5;padding:25px 34px;overflow:auto}
+.dl-screen-top{display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;margin-bottom:22px}
+.dl-screen-top>button{background:transparent;color:#087F6B;font-size:19px;padding:4px 10px 4px 0;border:0}
+.dl-screen-top h2{margin:0 0 0 22px;font-size:32px}
+#dl-today-date{margin-left:auto;color:#5B6560;font-size:16px}
+#dl-app-search{width:100%;height:50px;border-radius:12px;padding:10px 16px;border:0;background:#EBEEEB;color:#171C1A;font-size:18px}
+#dl-allapps .app-list{display:-webkit-flex;display:flex;-webkit-flex-wrap:wrap;flex-wrap:wrap;-webkit-align-content:flex-start;align-content:flex-start;margin:20px -5px 0;min-height:0}
+#dl-allapps .app-button{width:calc(33.333% - 10px);-webkit-flex:0 0 calc(33.333% - 10px);flex:0 0 calc(33.333% - 10px);margin:5px;height:62px;min-height:62px;border:0;border-radius:12px;background:#EBEEEB;color:#171C1A;font-weight:600;font-size:17px;text-align:center}
+#dl-allapps .app-button.running{background:#E5EFEB;color:#087F6B}
+.dl-event-list{padding:10px 0}
+.dl-event-item{display:-webkit-flex;display:flex;-webkit-align-items:flex-start;align-items:flex-start;padding:17px 12px;border-bottom:1px solid #DBE0DC;min-height:86px}
+.dl-event-item time{-webkit-flex:0 0 110px;flex:0 0 110px;font-size:25px;font-weight:650}
+.dl-event-item strong{font-size:22px;display:block}
+.dl-event-item span{font-size:16px;color:#5B6560;display:block;margin-top:5px}
+.dl-event-item.next{background:#E5EFEB;border-radius:12px;border-bottom:0}
+#library-modal{z-index:15}
+#reminders-settings{z-index:20}
+#meeting-alert{z-index:30}
+html[data-theme="light"] .library-dialog{background:#F5F6F4;border-color:#D9E0DA;color:#171C1A}
+html[data-theme="light"] .library-tab.active{color:#087F6B;border-bottom-color:#087F6B}
+html[data-theme="light"] .primary-button{background:#087F6B;color:#fff}
+html[data-theme="light"] .library-overlay{background:rgba(20,30,23,.5)}
+html[data-theme="light"] .quiet-button{color:#087F6B}
+@media(max-height:720px) and (min-width:761px){
+#remote-app.dayline{padding:10px 16px}
+.dl-header{-webkit-flex-basis:194px;flex-basis:194px}
+.dl-present{height:148px}
+.dl-clock{font-size:87px}
+.dl-next{-webkit-flex-basis:118px;flex-basis:118px;margin:3px 0 6px;padding:8px 18px}
+.dl-next-title{font-size:17px;line-height:22px}
+.dl-next-body{min-height:71px}
+.dl-next-time{font-size:40px}
+#remote-event{font-size:22px}
+.dl-shortcuts{min-height:108px}
+.dl-shortcut{min-height:102px;font-size:15px}
+.dl-app-icon{width:54px;height:54px;font-size:32px;margin-bottom:5px}
+.dl-music{-webkit-flex-basis:154px;flex-basis:154px;padding:10px 13px}
+.dl-art{width:86px;height:86px;-webkit-flex-basis:86px;flex-basis:86px}
+.dl-track h2{font-size:16px;max-height:56px}
+#track-artist{font-size:14px}
+#track-album{font-size:12px}
+.dl-play{height:56px;width:56px;min-width:56px;min-height:56px}
+.dl-volume .volume-label{font-size:14px}
+}
+@media(max-width:760px){
+#remote-app.dayline{overflow:auto;height:auto;min-height:100%;padding:14px}
+.dl-header{flex:0 0 auto}
+.dl-present{height:155px}
+.dl-clock{font-size:70px;letter-spacing:-3px}
+.dl-weather{padding-left:15px}
+#remote-weather-icon{width:33px;height:33px;flex-basis:33px;margin-right:5px;font-size:33px}
+#remote-weather-icon svg{width:33px;height:33px}
+#remote-temperature{font-size:38px;margin-right:7px}
+#remote-weather-summary{font-size:18px}
+.dl-weather-fine,.dl-weather-fine #remote-weather-detail{font-size:12px}
+.dl-next{flex:0 0 auto;padding:12px;margin-bottom:10px}
+.dl-next-time{font-size:31px;padding-right:10px;margin-right:10px}
+#remote-event{font-size:17px}
+#remote-event-detail{font-size:12px}
+.dl-today-button{font-size:15px;min-width:74px;padding:0 7px;margin-left:7px}
+.dl-shortcuts{flex-wrap:wrap}
+.dl-shortcut{flex:0 0 33.333%;min-height:100px;font-size:13px}
+.dl-music{flex-wrap:wrap;height:auto;min-height:230px;flex:0 0 auto}
+.dl-track{flex:1 1 60%}
+.dl-playback{flex:1 1 40%}
+.dl-volume{flex:1 1 100%;padding:8px 0 0;border:0}
+}
+/* Specificity corrections against the earlier remote stylesheet. */
+#remote-app.dayline #remote-date{font-size:25px!important;font-weight:600!important;color:#171C1A!important;letter-spacing:-.55px;line-height:1.2}
+#remote-app.dayline #remote-clock{font-size:clamp(74px,10.2vw,120px)!important;font-weight:700!important;line-height:1!important;letter-spacing:-4px}
+#remote-app.dayline #remote-weather-icon{width:60px;height:60px;flex:0 0 60px;-webkit-flex:0 0 60px;color:#F1B80D!important}
+#remote-app.dayline #remote-weather-detail{display:inline;font-size:17px;color:#5B6560;line-height:1.3;margin:0;white-space:nowrap}
+#remote-app.dayline #remote-weather-summary{display:inline;font-size:27px;font-weight:600;color:#171C1A;line-height:1.2}
+#remote-app.dayline #remote-temperature{font-size:62px;color:#171C1A;font-weight:700}
+#remote-app.dayline .dl-weather-fine #remote-location{display:inline;font-size:17px;color:#5B6560;margin:0}
+#remote-app.dayline .dl-next #remote-event{font-size:28px;line-height:1.1;font-weight:650;max-height:62px;color:#171C1A}
+#remote-app.dayline .dl-next #remote-event-detail{font-size:18px;line-height:1.3;color:#5B6560}
+#remote-app.dayline .dl-next #remote-event-day{display:none!important}
+#remote-app.dayline #remote-event-time{font-size:52px;font-weight:700;line-height:1.1;margin:0 28px 0 0;padding-right:28px;-webkit-flex:0 0 auto;flex:0 0 auto;color:#171C1A}
+html[data-theme="light"] #remote-app.dayline .dl-volume .volume-track>span,html[data-theme="light"] #remote-app.dayline .dl-playback .progress-track>span{background:#087F6B}
+html[data-theme="light"] #remote-app.dayline .dl-volume .volume-track,html[data-theme="light"] #remote-app.dayline .dl-playback .progress-track{background:#CBD1CD}
+html[data-theme="light"] #remote-app.dayline .dl-volume .volume-controls button{background:#DEE2DF;color:#171C1A;border:0}
+html[data-theme="light"] #remote-app.dayline .dl-play{background:#087F6B;color:#fff}
+html[data-theme="light"] #remote-app.dayline .dl-today-button{background:#087F6B;color:#fff}
+.dl-chrome,.dl-keynote,.dl-mail,.dl-chatgpt,.dl-finder{background-size:cover;background-position:center;background-repeat:no-repeat;color:transparent!important;-webkit-text-stroke:0!important;border:0}
+.dl-chrome{background-image:url('/control/assets/chrome.png');border-radius:16px}
+.dl-keynote{background-image:url('/control/assets/keynote.png')}
+.dl-mail{background-image:url('/control/assets/mail.png')}
+.dl-chatgpt{background-image:url('/control/assets/chatgpt.png')}
+.dl-finder{background-image:url('/control/assets/finder.png')}
+@media(max-height:720px) and (min-width:761px){
+#remote-app.dayline #remote-clock{font-size:clamp(74px,8.2vw,100px)!important}
+#remote-app.dayline #remote-event-time{font-size:40px}
+#remote-app.dayline .dl-next #remote-event{font-size:22px}
+#remote-app.dayline .dl-next #remote-event-detail{font-size:15px}
+#remote-app.dayline #remote-temperature{font-size:46px}
+#remote-app.dayline #remote-weather-summary{font-size:21px}
+#remote-app.dayline .dl-weather-fine #remote-location,#remote-app.dayline #remote-weather-detail{font-size:15px}
+#remote-app.dayline #remote-weather-icon{width:45px;height:45px;flex-basis:45px;-webkit-flex-basis:45px}
+#remote-app.dayline #remote-weather-icon svg{width:45px;height:45px}
+}
+/* iOS 9/Safari 9 safe pixel fallbacks: clamp() is not available there. */
+#remote-app.dayline #remote-clock{font-size:104px!important;font-size:clamp(74px,10.2vw,120px)!important}
+html[data-theme="light"] #remote-app.dayline .dl-tools .dl-icon{color:#171C1A}
+#remote-app.dayline .connection #connection-text{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+#remote-app.dayline .connection{width:18px;min-width:18px;padding:0;margin-right:4px;text-align:center}
+#remote-app.dayline .connection i{height:8px;width:8px;margin:0;vertical-align:middle}
+@media(max-height:720px) and (min-width:761px){#remote-app.dayline #remote-clock{font-size:88px!important;font-size:clamp(74px,8.2vw,100px)!important}}
+@media(max-width:760px){#remote-app.dayline #remote-clock{font-size:70px!important}}
+
+/* Icon-first launchpad. Primary affordance is the recognizable native/brand image, not a gray card. */
+#dl-allapps .app-list{margin:24px -10px 0;min-height:0;align-content:flex-start;-webkit-align-content:flex-start}
+#dl-allapps .app-button,
+html[data-theme="light"] #dl-allapps .app-button,
+html[data-theme="dark"] #dl-allapps .app-button{
+ position:relative;display:-webkit-flex;display:flex;-webkit-flex-direction:column;flex-direction:column;
+ -webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;
+ margin:3px 5px 11px;padding:4px 8px;width:calc(33.333% - 10px);-webkit-flex:0 0 calc(33.333% - 10px);flex:0 0 calc(33.333% - 10px);
+ height:83px;min-height:83px;background:transparent;border:0;border-radius:12px;color:#171C1A;font-size:14px;font-weight:600;
+}
+#dl-allapps .app-button:active,html[data-theme="light"] #dl-allapps .app-button:active{background:#E5EFEB;border-color:transparent}
+#dl-allapps .app-button.running,html[data-theme="light"] #dl-allapps .app-button.running{background:transparent;color:#171C1A}
+#dl-allapps .app-button.running:after{content:"";position:absolute;bottom:3px;width:5px;height:5px;border-radius:100%;background:#087F6B}
+#dl-allapps .dl-launch-icon{display:block;height:52px;width:52px;max-height:52px;object-fit:contain;-webkit-flex:0 0 52px;flex:0 0 52px;border-radius:11px}
+#dl-allapps .dl-launch-name{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:100%;line-height:20px;font-size:15px;margin-top:5px;text-align:center}
+#dl-allapps .app-button.selected{background:transparent!important;border-color:transparent}
+#dl-allapps .app-button.selected:after{content:"";position:absolute;bottom:3px;width:5px;height:5px;border-radius:100%;background:#087F6B}
+@media(min-height:760px){#dl-allapps .app-button{height:91px;min-height:91px;margin-bottom:12px}}
+@media(max-height:720px) and (min-width:761px){#dl-allapps .app-button{height:74px;min-height:74px;margin-bottom:6px}#dl-allapps .dl-launch-icon{width:45px;height:45px;max-height:45px;-webkit-flex-basis:45px;flex-basis:45px}}
+
+/* Actual album art when available; fallback stays visible otherwise. */
+.dl-art{position:relative}
+.dl-art #music-cover{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;border-radius:inherit}
+.dl-art #music-cover-fallback{display:-webkit-flex;display:flex;align-items:center;justify-content:center;width:100%;height:100%}
+
+/* Dayline Dark: use relative luminance, not bright panel outlines. */
+html[data-theme="dark"],html[data-theme="dark"] body{background:#11191E!important;color:#F2F5F3!important}
+html[data-theme="dark"] #remote-app.dayline,
+html[data-theme="dark"] #dl-today,
+html[data-theme="dark"] #dl-allapps{background:#11191E!important;color:#F2F5F3!important}
+html[data-theme="dark"] #remote-app.dayline #remote-date,
+html[data-theme="dark"] #remote-app.dayline #remote-clock,
+html[data-theme="dark"] #remote-app.dayline #remote-weather-summary,
+html[data-theme="dark"] #remote-app.dayline #remote-temperature,
+html[data-theme="dark"] #remote-app.dayline .dl-next #remote-event,
+html[data-theme="dark"] #remote-app.dayline #remote-event-time,
+html[data-theme="dark"] #remote-app.dayline .dl-next-title,
+html[data-theme="dark"] #remote-app.dayline .dl-track h2,
+html[data-theme="dark"] #remote-app.dayline #track-artist,
+html[data-theme="dark"] #remote-app.dayline .dl-volume .volume-label,
+html[data-theme="dark"] #remote-app.dayline .dl-shortcut,
+html[data-theme="dark"] #dl-allapps .dl-screen-top h2,
+html[data-theme="dark"] #dl-today .dl-screen-top h2,
+html[data-theme="dark"] #dl-today .dl-event-item strong{color:#F2F5F3!important}
+html[data-theme="dark"] #remote-app.dayline .dl-weather-fine,
+html[data-theme="dark"] #remote-app.dayline .dl-weather-fine #remote-location,
+html[data-theme="dark"] #remote-app.dayline #remote-weather-detail,
+html[data-theme="dark"] #remote-app.dayline .dl-next #remote-event-detail,
+html[data-theme="dark"] #remote-app.dayline #track-album,
+html[data-theme="dark"] #remote-app.dayline .dl-playback .progress-time,
+html[data-theme="dark"] #dl-today .dl-event-item span,
+html[data-theme="dark"] #dl-today-date{color:#B5C1BA!important}
+html[data-theme="dark"] #remote-app.dayline .dl-weather{border-left-color:#33403E}
+html[data-theme="dark"] #remote-app.dayline .dl-next{background:#19352F;border:0}
+html[data-theme="dark"] #remote-app.dayline .dl-next-time{border-right-color:#3B554C}
+html[data-theme="dark"] #remote-app.dayline .dl-today-button{background:#67D9BE!important;color:#10231E!important}
+html[data-theme="dark"] #remote-app.dayline .dl-music{background:#202B2E;border:0}
+html[data-theme="dark"] #remote-app.dayline .dl-volume{border-left-color:#394744}
+html[data-theme="dark"] #remote-app.dayline .dl-round,
+html[data-theme="dark"] #remote-app.dayline .dl-volume .volume-controls button{background:#344146;color:#F3F6F4;border:0}
+html[data-theme="dark"] #remote-app.dayline .dl-play{background:#67D9BE!important;color:#10231E!important}
+html[data-theme="dark"] #remote-app.dayline .dl-play:disabled{opacity:.4}
+html[data-theme="dark"] #remote-app.dayline .dl-volume .volume-track,
+html[data-theme="dark"] #remote-app.dayline .dl-playback .progress-track{background:#51605D}
+html[data-theme="dark"] #remote-app.dayline .dl-volume .volume-track>span,
+html[data-theme="dark"] #remote-app.dayline .dl-playback .progress-track>span{background:#67D9BE}
+html[data-theme="dark"] #remote-app.dayline .dl-track-detail{color:#D2DFD9}
+html[data-theme="dark"] #remote-app.dayline .dl-art{background:#30423E;color:#67D9BE}
+html[data-theme="dark"] #remote-app.dayline .dl-tools .dl-icon{color:#F2F5F3}
+html[data-theme="dark"] #remote-app.dayline .connection{color:#67D9BE}
+html[data-theme="dark"] #remote-app.dayline .dl-shortcut:active{background:#263B38}
+html[data-theme="dark"] #remote-app.dayline .dl-apps-icon{color:#67D9BE}
+html[data-theme="dark"] #dl-allapps #dl-app-search{background:#273539;color:#F2F5F3;border:0}
+html[data-theme="dark"] #dl-allapps .app-button,
+html[data-theme="dark"] #dl-allapps .app-button.running,
+html[data-theme="dark"] #dl-allapps .app-button.selected{background:transparent!important;color:#F2F5F3!important;border:0!important}
+html[data-theme="dark"] #dl-allapps .app-button:active{background:#263B38!important}
+html[data-theme="dark"] #dl-allapps .app-button.running:after,
+html[data-theme="dark"] #dl-allapps .app-button.selected:after{background:#67D9BE}
+html[data-theme="dark"] .dl-screen-top>button{color:#67D9BE}
+html[data-theme="dark"] .dl-event-item{border-bottom-color:#30403B}
+html[data-theme="dark"] .dl-event-item.next{background:#19352F;border-bottom:0}
+html[data-theme="dark"] .library-overlay{background:rgba(3,10,12,.72)}
+html[data-theme="dark"] .library-dialog,
+html[data-theme="dark"] .library-dialog.panel{background:#202B2E!important;color:#F2F5F3!important;border-color:#202B2E!important}
+html[data-theme="dark"] .library-dialog h2,
+html[data-theme="dark"] .library-dialog .library-track,
+html[data-theme="dark"] .library-dialog .library-tile{color:#F2F5F3}
+html[data-theme="dark"] .library-tab.active{background:#29473E!important;color:#67D9BE!important;border-color:transparent!important;border-bottom-color:#67D9BE!important}
+html[data-theme="dark"] .library-search-row input{background:#2C393D!important;color:#F2F5F3!important;border-color:#364741!important}
+html[data-theme="dark"] .library-dialog .primary-button{background:#67D9BE!important;color:#10231E!important}
+html[data-theme="dark"] .library-dialog .library-track,
+html[data-theme="dark"] .library-dialog .library-tile{background:#2C393D!important;border-color:transparent!important}
+html[data-theme="dark"] .library-dialog .quiet-button{background:#344146!important;color:#F2F5F3!important;border-color:transparent!important}
+html[data-theme="dark"] .reminders-settings,
+html[data-theme="dark"] .meeting-alert-dialog{background:#202B2E!important;color:#F2F5F3!important;border-color:transparent!important}
+html[data-theme="dark"] .reminders-settings .primary-button,
+html[data-theme="dark"] .meeting-alert-dialog .primary-button{background:#67D9BE!important;color:#10231E!important}
+html[data-theme="dark"] .reminders-settings input,
+html[data-theme="dark"] .reminders-settings select{accent-color:#67D9BE;color:#F2F5F3}
+html[data-theme="dark"] .reminders-settings p{color:#B5C1BA}
+html[data-theme="dark"] .reminders-settings .quiet-button,
+html[data-theme="dark"] .meeting-alert-dialog .quiet-button{background:#344146!important;color:#F2F5F3!important;border:0!important}
+/* Compact icon + label launcher, shared by Light and Dark. */
+#dl-allapps .app-button,
+html[data-theme="light"] #dl-allapps .app-button,
+html[data-theme="dark"] #dl-allapps .app-button,
+html[data-theme="dark"] #dl-allapps .app-button.running,
+html[data-theme="dark"] #dl-allapps .app-button.selected{
+ display:-webkit-flex!important;display:flex!important;
+ -webkit-flex-direction:row!important;flex-direction:row!important;
+ -webkit-align-items:center!important;align-items:center!important;
+ -webkit-justify-content:flex-start!important;justify-content:flex-start!important;
+ height:72px!important;min-height:72px!important;
+ padding:7px 15px!important;margin:4px 5px 6px!important;
+ border:0!important;border-radius:11px!important;
+ background:transparent!important;
+ text-align:left!important;
+}
+#dl-allapps .dl-launch-icon{
+ width:43px!important;height:43px!important;max-height:43px!important;
+ -webkit-flex:0 0 43px!important;flex:0 0 43px!important;
+ object-fit:contain;border-radius:10px;margin:0 13px 0 0;
+}
+#dl-allapps .dl-launch-name{
+ -webkit-flex:1 1 auto;flex:1 1 auto;min-width:0;
+ width:auto!important;display:block!important;
+ text-align:left!important;margin:0!important;
+ font-size:15px!important;line-height:20px!important;
+ font-weight:500!important;
+ overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+}
+#dl-allapps .app-button.running:after,
+#dl-allapps .app-button.selected:after,
+html[data-theme="dark"] #dl-allapps .app-button.running:after,
+html[data-theme="dark"] #dl-allapps .app-button.selected:after{
+ position:absolute;left:33px;bottom:7px;width:5px;height:5px;
+}
+@media(max-height:720px) and (min-width:761px){
+ #dl-allapps .app-button{height:63px!important;min-height:63px!important;margin-bottom:3px!important}
+ #dl-allapps .dl-launch-icon{width:39px!important;height:39px!important;max-height:39px!important;-webkit-flex-basis:39px!important;flex-basis:39px!important}
+}
+/* Running indicator belongs to the row, not beneath the artwork. */
+#dl-allapps .app-button.running:after,
+#dl-allapps .app-button.selected:after,
+html[data-theme="dark"] #dl-allapps .app-button.running:after,
+html[data-theme="dark"] #dl-allapps .app-button.selected:after{
+ left:auto!important;right:13px!important;top:50%!important;bottom:auto!important;
+ margin-top:-3px!important;width:6px;height:6px;
+}
+
+/* QA: match optical shape and center, not just image dimensions. */
+#dl-allapps .dl-icon-tile{
+  display:-webkit-flex!important;display:flex!important;
+  -webkit-align-items:center;align-items:center;-webkit-justify-content:center;justify-content:center;
+  width:48px!important;height:48px!important;
+  -webkit-flex:0 0 48px!important;flex:0 0 48px!important;
+  margin:0 13px 0 0!important;
+  padding:0!important;overflow:hidden!important;
+  border-radius:12px!important;
+  background:#E7EBE9!important;
+  border:0!important;box-shadow:none!important;
+}
+html[data-theme="dark"] #dl-allapps .dl-icon-tile{background:#2B3A3C!important}
+#dl-allapps .dl-launch-icon{
+  display:block!important;object-fit:contain!important;
+  height:35px!important;width:35px!important;max-height:35px!important;
+  -webkit-flex:0 0 35px!important;flex:0 0 35px!important;
+  margin:0!important;border-radius:7px!important;
+  box-shadow:none!important;background:transparent!important;
+}
+#dl-allapps .app-button[data-app="gemini"] .dl-launch-icon,
+#dl-allapps .app-button[data-app="googlemap"] .dl-launch-icon,
+#dl-allapps .app-button[data-app="navermap"] .dl-launch-icon,
+#dl-allapps .app-button[data-app="github"] .dl-launch-icon,
+#dl-allapps .app-button[data-app="linkedin"] .dl-launch-icon,
+#dl-allapps .app-button[data-app="youtube"] .dl-launch-icon{width:37px!important;height:37px!important;max-height:37px!important;-webkit-flex-basis:37px!important;flex-basis:37px!important}
+#dl-allapps .app-button.running:after,
+#dl-allapps .app-button.selected:after,
+html[data-theme="dark"] #dl-allapps .app-button.running:after,
+html[data-theme="dark"] #dl-allapps .app-button.selected:after{
+  left:auto!important;right:12px!important;
+  top:50%!important;bottom:auto!important;margin-top:-3px!important;
+}
+#dl-allapps .dl-launch-name{font-size:15px!important;font-weight:500!important}
+@media(max-height:720px) and (min-width:761px){
+ #dl-allapps .dl-icon-tile{width:44px!important;height:44px!important;-webkit-flex-basis:44px!important;flex-basis:44px!important}
+ #dl-allapps .dl-launch-icon{width:33px!important;height:33px!important;max-height:33px!important;-webkit-flex-basis:33px!important;flex-basis:33px!important}
+}
+/* One consistent running marker, anchored to the icon tile. */
+#dl-allapps .app-button.running:after,
+#dl-allapps .app-button.selected:after,
+html[data-theme="dark"] #dl-allapps .app-button.running:after,
+html[data-theme="dark"] #dl-allapps .app-button.selected:after{
+ left:55px!important;right:auto!important;top:10px!important;bottom:auto!important;
+ margin:0!important;width:6px!important;height:6px!important;
+}
+/* Optical badge placement: inside the icon tile's top-right, not floating above it. */
+#dl-allapps .app-button.running:after,
+#dl-allapps .app-button.selected:after,
+html[data-theme="dark"] #dl-allapps .app-button.running:after,
+html[data-theme="dark"] #dl-allapps .app-button.selected:after{
+ top:17px!important;left:55px!important;
+}
+
+/* iOS 9 Safari artwork: background of a fixed square, avoid partial object-fit/absolute-img support.
+   MP's artwork bridge always supplies a square 220x220 image. */
+#remote-app.dayline .dl-art{
+ -webkit-flex-shrink:0!important;flex-shrink:0!important;
+ min-width:108px!important;max-width:108px!important;
+ width:108px!important;height:108px!important;
+ background-position:center center;background-repeat:no-repeat;background-size:100% 100%;
+ position:relative;overflow:hidden;
+}
+#remote-app.dayline .dl-art #music-cover{display:none!important}
+#remote-app.dayline .dl-art #music-cover-fallback.hidden{display:none!important}
+@media(max-height:720px) and (min-width:761px){
+ #remote-app.dayline .dl-art{
+  min-width:86px!important;max-width:86px!important;
+  width:86px!important;height:86px!important;
+  -webkit-flex-basis:86px!important;flex-basis:86px!important;
+ }
+}
+@media(max-width:760px){
+ #remote-app.dayline .dl-art{
+  min-width:86px!important;max-width:86px!important;
+  width:86px!important;height:86px!important;
+  -webkit-flex-basis:86px!important;flex-basis:86px!important;
+ }
+}
+
+/* Product Design audit: coherent 3x6 icon-label rows, measured at 1024x672 and 1024x768. */
+#dl-allapps{padding:18px 28px!important}
+#dl-allapps .dl-screen-top{min-height:48px!important;margin-bottom:14px!important}
+#dl-allapps .dl-screen-top h2{font-size:28px!important;font-weight:650!important;letter-spacing:-.6px}
+#dl-allapps #dl-app-search{height:46px!important;font-size:16px!important;border-radius:12px!important;padding:8px 14px!important}
+#dl-allapps .app-list{margin:12px -5px 0!important;min-height:0!important;align-content:flex-start!important;-webkit-align-content:flex-start!important}
+#dl-allapps .app-button,
+html[data-theme="light"] #dl-allapps .app-button,
+html[data-theme="dark"] #dl-allapps .app-button,
+html[data-theme="dark"] #dl-allapps .app-button.running,
+html[data-theme="dark"] #dl-allapps .app-button.selected{
+ height:67px!important;min-height:67px!important;
+ margin:2px 5px 3px!important;padding:6px 10px!important;
+ border:0!important;border-radius:12px!important;
+ -webkit-align-items:center!important;align-items:center!important;
+ background:transparent!important;
+}
+#dl-allapps .dl-icon-tile{
+ width:46px!important;height:46px!important;
+ -webkit-flex:0 0 46px!important;flex:0 0 46px!important;
+ border-radius:12px!important;margin-right:13px!important;
+ background:#E9EDEB!important;
+}
+html[data-theme="dark"] #dl-allapps .dl-icon-tile{background:#2C3B3E!important}
+html[data-theme="light"] #dl-allapps .app-button.running .dl-icon-tile,
+html[data-theme="light"] #dl-allapps .app-button.selected .dl-icon-tile{background:#DCEFE7!important}
+html[data-theme="dark"] #dl-allapps .app-button.running .dl-icon-tile,
+html[data-theme="dark"] #dl-allapps .app-button.selected .dl-icon-tile{background:#285247!important}
+#dl-allapps .dl-launch-icon,
+#dl-allapps .app-button[data-app="gemini"] .dl-launch-icon,
+#dl-allapps .app-button[data-app="googlemap"] .dl-launch-icon,
+#dl-allapps .app-button[data-app="navermap"] .dl-launch-icon,
+#dl-allapps .app-button[data-app="github"] .dl-launch-icon,
+#dl-allapps .app-button[data-app="linkedin"] .dl-launch-icon,
+#dl-allapps .app-button[data-app="youtube"] .dl-launch-icon{
+ width:36px!important;height:36px!important;max-height:36px!important;
+ -webkit-flex:0 0 36px!important;flex:0 0 36px!important;
+ border-radius:8px!important;
+}
+#dl-allapps .dl-launch-name{font-size:16px!important;line-height:22px!important;font-weight:500!important;text-align:left!important}
+#dl-allapps .app-button.running:after,
+#dl-allapps .app-button.selected:after,
+html[data-theme="dark"] #dl-allapps .app-button.running:after,
+html[data-theme="dark"] #dl-allapps .app-button.selected:after{display:none!important;content:none!important}
+@media(max-height:690px) and (min-width:761px){
+ #dl-allapps{padding-top:13px!important;padding-bottom:12px!important}
+ #dl-allapps .dl-screen-top{margin-bottom:8px!important}
+ #dl-allapps .app-list{margin-top:10px!important}
+ #dl-allapps .app-button{height:63px!important;min-height:63px!important;margin-bottom:2px!important}
+}
+
+#dl-allapps .dl-icon-letter{font-size:23px;font-weight:650;color:#087F6B;line-height:1}
+html[data-theme="dark"] #dl-allapps .dl-icon-letter{color:#67D9BE}

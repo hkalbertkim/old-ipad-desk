@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1024, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="MP Dashboard">
+<meta name="format-detection" content="telephone=no">
+<title>MP Desk Panel</title>
+<link rel="stylesheet" href="/style.css?v=en2">
+</head>
+<body>
+<!--ICONS-->
+<main id="app">
+  <header class="hero">
+    <div class="clock-block">
+      <div class="eyebrow"><span class="brand-mark"><i></i><i></i><i></i><i></i></span> MP <span class="brand-divider">/</span> Desk Panel</div>
+      <div class="clock-line"><span id="clock">--:--</span><span id="seconds">--</span></div>
+      <div id="date" class="date">Checking Seoul time</div>
+    </div>
+    <div class="weather-block">
+      <div class="weather-current"><span id="weather-icon" class="weather-icon"></span><span id="weather-temp" class="weather-temp">—<small>°</small></span><div class="weather-copy"><strong id="weather-title">Checking weather</strong><span id="weather-detail">Please wait</span></div></div>
+      <div id="weather-next" class="weather-next">Seoul · Current weather</div>
+    </div>
+    <div class="host-block">
+      <div id="connection" class="connection waiting"><i></i><span id="connection-text">Connecting</span></div>
+      <strong class="host-title">My Workspace</strong>
+      <span id="hardware" class="hardware">MP · M3 Max · 128GB</span>
+      <span id="collection-time" class="collection-time">Waiting for live data</span>
+    </div>
+  </header>
+
+  <section id="metrics" class="metrics is-stale" aria-label="Current MP status">
+    <article class="metric-card cpu-card">
+      <div class="metric-label"><span class="metric-dot mint"></span>CPU</div>
+      <div class="metric-number"><span id="cpu-value">—</span><small>%</small></div>
+      <div class="meter"><span id="cpu-meter" class="mint-fill"></span></div>
+      <div id="cpu-detail" class="metric-detail">Waiting for CPU data</div>
+    </article>
+    <article class="metric-card memory-card">
+      <div class="metric-label"><span class="metric-dot blue"></span>Memory</div>
+      <div class="metric-number"><span id="memory-value">—</span><small>GB</small></div>
+      <div class="meter"><span id="memory-meter" class="blue-fill"></span></div>
+      <div id="memory-detail" class="metric-detail">Waiting for memory data</div>
+    </article>
+    <article class="metric-card disk-card">
+      <div class="metric-label"><span class="metric-dot lilac"></span>Free Space</div>
+      <div class="metric-number"><span id="disk-value">—</span><small id="disk-unit">GB</small></div>
+      <div class="meter"><span id="disk-meter" class="lilac-fill"></span></div>
+      <div id="disk-detail" class="metric-detail">Waiting for storage data</div>
+    </article>
+    <article class="metric-card network-card">
+      <div class="metric-label"><span class="metric-dot amber"></span>Network</div>
+      <div class="network-line"><span class="direction">↓</span><strong id="rx-value">—</strong><small id="rx-unit">KB/s</small></div>
+      <div class="network-line upload"><span class="direction">↑</span><strong id="tx-value">—</strong><small id="tx-unit">KB/s</small></div>
+      <div class="metric-detail">Download <span class="detail-separator">/</span> Upload</div>
+    </article>
+    <article class="metric-card battery-card">
+      <div class="metric-label"><span class="metric-dot mint"></span>MP Battery</div>
+      <div class="metric-number"><span id="battery-value">—</span><small>%</small></div>
+      <div class="meter"><span id="battery-meter" class="mint-fill"></span></div>
+      <div id="battery-detail" class="metric-detail">Checking power status</div>
+    </article>
+  </section>
+
+  <section class="trends" aria-label="Recent usage">
+    <article class="panel trend-panel">
+      <div class="panel-heading"><h2>System Load</h2><div class="legend"><span><i class="mint"></i>CPU</span><span><i class="blue"></i>Memory</span></div></div>
+      <div class="chart-wrap"><canvas id="usage-chart" aria-label="Recent CPU and memory usage"></canvas><span id="usage-empty" class="chart-empty">Waiting for the first sample</span></div>
+      <div class="chart-caption"><span id="usage-caption">Collecting live samples</span><span>Last 10 minutes</span></div>
+    </article>
+    <article class="panel trend-panel">
+      <div class="panel-heading"><h2>Network Traffic</h2><div class="legend"><span><i class="amber"></i>Download</span><span><i class="lilac"></i>Upload</span></div></div>
+      <div class="chart-wrap"><canvas id="network-chart" aria-label="Recent network download and upload rates"></canvas><span id="network-empty" class="chart-empty">Waiting for the first sample</span></div>
+      <div class="chart-caption"><span id="network-caption">Actual transfer rate</span><span>Every 15 seconds</span></div>
+    </article>
+  </section>
+
+  <section class="tools">
+    <article id="note-panel" class="panel note-panel">
+      <div class="panel-heading"><h2>Notes</h2><span id="note-status" class="subtle">Saved on this device</span><button id="note-done" type="button">Done</button></div>
+      <textarea id="note" aria-label="Notes" placeholder="Jot down your next task or a passing thought." spellcheck="false" maxlength="12000"></textarea>
+      <div class="note-hint">A little space for your next idea.</div>
+    </article>
+    <article class="panel timer-panel">
+      <div class="panel-heading"><h2 id="timer-title">Focus Timer</h2><div class="timer-presets" aria-label="Timer duration"><button type="button" data-minutes="25" class="selected">25 min</button><button type="button" data-minutes="50">50 min</button><button type="button" data-minutes="5">5 min</button></div></div>
+      <div class="timer-main"><div><div id="timer-time" class="timer-time">25:00</div><div id="timer-state" class="timer-state">Time to focus on one thing</div></div><div class="timer-actions"><button id="timer-toggle" class="primary-button" type="button">Start</button><button id="timer-reset" class="quiet-button" type="button">Reset</button></div></div>
+    </article>
+  </section>
+
+  <footer class="footer"><span id="uptime">Checking MP status</span><span class="footer-right"><span id="footer-status">Updates every 15 seconds</span><button id="refresh" type="button" aria-label="Refresh status">Refresh <span aria-hidden="true">↻</span></button></span></footer>
+</main>
+<script src="/app.js?v=en2"></script>
+</body>
+</html>

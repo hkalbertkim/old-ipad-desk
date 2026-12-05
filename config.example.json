@@ -1,0 +1,17 @@
+{
+  "port": 8090,
+  "bind": "127.0.0.1",
+  "token": "REPLACE_WITH_RANDOM_SECRET",
+  "timezone": "Asia/Seoul",
+  "ics_url": "",
+  "location": {
+    "name": "Seoul",
+    "lat": 37.5665,
+    "lon": 126.978
+  },
+  "servers": [],
+  "control_hosts": [
+    "localhost:8090",
+    "127.0.0.1:8090"
+  ]
+}
