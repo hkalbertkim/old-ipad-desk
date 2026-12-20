@@ -6,6 +6,8 @@ Designed for **iPad mini 1 (iOS 9.3.5 / Safari 9)** and other older iPads. The M
 
 > **Status:** Setup and native helper builds tested on macOS. The interface has previously been used on iPad mini 1, but the new public installer and audio configuration still need a full fresh-device acceptance test. Run only on a trusted local network.
 
+**[Install on a Mac](docs/INSTALL.md)** · [Security and LAN-only access](SECURITY.md)
+
 ![Old iPad Desk Light home](docs/screenshots/01-home-light.png)
 
 *Actual rendered UI at 1024×768. Personal data was replaced with sample content.*
@@ -88,6 +90,8 @@ Open-Meteo weather ───┘       + native bridges           Home Screen web
 
 The iPad requires no login to any third-party service. Music playback stays on the Mac. Never expose port 8090 to the public internet.
 
+<br />
+
 ## Useful commands
 
 ~~~sh
@@ -98,6 +102,8 @@ python3 scripts/configure.py --print
 ~~~
 
 [Change settings](docs/CUSTOMIZE.md) · [Remove services](docs/INSTALL.md#remove-the-background-services)
+
+<br />
 
 ## Credits and license
 
